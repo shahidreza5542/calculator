@@ -57,6 +57,10 @@ input:hover {
     height: 70px;
 }
 
+.in-box:hover {
+    background-color: transparent;
+}
+
 .eql-btn {
     width: 123px;
 }
